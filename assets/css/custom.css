@@ -137,6 +137,15 @@ a.pub-media:hover .blurfill .fg { transform: scale(1.04); }
   transition: background-color 0.15s ease, color 0.15s ease;
 }
 .pub-links a:hover { background: var(--global-theme-color); color: #fff !important; }
+.pub-links .soon {
+  display: inline-block;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: #9a9a9a;
+  border: 1px dashed #b8b8b8;
+  border-radius: 4px;
+  padding: 1px 10px;
+}
 
 /* ----------------------------- Dark mode ---------------------------- */
 @media (prefers-color-scheme: dark) {
